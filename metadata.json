@@ -1,0 +1,6 @@
+{
+  "name": "Atiswini ERP",
+  "description": "Atiswini Enterprise Management System (AEMS) - Enterprise Resource Planning system for Atiswini Enterprise to manage sales, inventory, customers, suppliers, purchases, and expenses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
